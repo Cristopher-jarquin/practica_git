@@ -1,0 +1,18 @@
+* {
+    background-color: blue;
+    
+}
+
+.titulo {
+    text-align: center;
+    background-color: aqua;
+    border-radius: 50px;
+    
+
+}
+
+.bienvenida {
+    background-color: white;
+    border-radius: 30px;
+    text-align: center;
+}
